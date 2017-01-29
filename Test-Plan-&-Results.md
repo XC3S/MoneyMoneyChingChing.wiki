@@ -2,6 +2,6 @@
 
 ### DynamicScaling10Step
 
-Start: 10.000€
-Duration: -
-End: -
+Start: 10.000€ 
+Duration: - 
+End: - 

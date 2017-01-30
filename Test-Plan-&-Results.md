@@ -2,6 +2,7 @@
 
 ### DynamicScaling10Step
 
+Date: 30.01.2017
 Start: 10.000€  
 Duration: ~5h  
 End: -  
